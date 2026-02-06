@@ -1,23 +1,19 @@
-import logo from './logo.svg';
-import './App.css';
+import { useEffect } from "react";
 
 function App() {
+
+  // Runs only once when the page loads
+  useEffect(() => {
+    console.log("Welcome message displayed.");
+  }, []);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="container mt-5">
+      <div className="card text-center p-4 shadow">
+        <h2 className="text-primary">
+          Hello, user! Welcome to our site.
+        </h2>
+      </div>
     </div>
   );
 }
